@@ -1,12 +1,13 @@
 # Melhorias a partir do uso real
 
-Registro público atualizado em 30/10/2026. Estes exemplos resumem mudanças implementadas; não são métricas de satisfação nem uma declaração de aprovação do aplicativo pela Google Play.
+Registro público atualizado em 29/11/2026. Estes exemplos resumem mudanças implementadas; não são métricas de satisfação nem uma declaração de aprovação do aplicativo pela Google Play.
 
 | Caso | Observação recebida | Mudança | Validação registrada |
 | --- | --- | --- | --- |
 | Baú de Recompensas | A ilustração precisava de melhor acabamento; a nova arte ficou grande demais na tela. | Nova arte com volume, narração da Clara ao abrir e redução de 20% do tamanho. | Inspeção visual no Galaxy S24 e aprovação do tamanho por Leandro. |
 | Consulta de talentos | Tocar no indicador de saldo não abria nenhuma informação. | Painel interativo com saldo e explicação de como ganhar talentos. | Abrir, fechar e reabrir conferidos na web e no Galaxy S24. |
 | Caça-palavras | Era desejável arrastar o dedo, além da seleção por dois toques, e ouvir orientação e celebração. | Seleção por arraste e narração interativa, preservando os controles anteriores. | Interações verificadas no navegador e testes automatizados aprovados. Instalação Android registrada separadamente; ela não comprova, sozinha, teste físico dos gestos e do áudio. |
+| Quiz e tela Início | Quem ainda não tinha entrado não conseguia ver a tela Início nem jogar o Quiz da Criação. | Tela Início aberta antes do login e Quiz da Criação liberado para todos, junto com a imagem correta do céu no Dia 2. | Conferido em reinoup.com; publicado na versão 72 do teste fechado da Google Play. |
 
 As alterações foram integradas à experiência web e aos pacotes Android enviados às faixas de teste. A disponibilidade na Google Play depende do status de cada lançamento.
 
